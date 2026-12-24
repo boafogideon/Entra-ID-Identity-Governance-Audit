@@ -160,15 +160,42 @@ Reran the automated audit script and successfully
 identified the retained group membership.
 <img width="1457" height="625" alt="image" src="https://github.com/user-attachments/assets/deb85059-7e78-4471-aeee-328123796141" />
 
+### 5.2 Access Remediation and Validation
 
+Remediated identified access discrepancies
+through Microsoft Entra ID by removing excessive
+group memberships, restoring required access,
+and completing simulated employee offboarding.
 
+Reran the automated PowerShell audit to verify
+the effectiveness of remediation activities.
 
+| Metric | Before remediation | After remediation |
+|---|---|---|
+| Accounts audited | 6 | 6 |
+| Compliant accounts | 3 | 6 |
+| Noncompliant accounts | 3 | 0 |
+| Access findings | 4 | 0 |
+| Compliance rate | 50% | 100% |
+<img width="1467" height="605" alt="image" src="https://github.com/user-attachments/assets/fc61a7d3-872f-402d-8e61-718bf00ac863" />
+<img width="1907" height="986" alt="image" src="https://github.com/user-attachments/assets/6dcb014a-892b-475b-bad8-c471850cfc53" />
 
+## Conclusion
 
+Successfully developed and tested an automated
+identity governance and access auditing solution
+using Microsoft Entra ID, Microsoft Graph,
+and PowerShell.
 
+The project demonstrated automated access
+validation, least privilege enforcement, access
+reviews, offboarding validation, audit reporting,
+and remediation verification.
 
+## Project Scope
 
-
-## Project Status
-
-In progress.
+This project uses six fictional employees and
+four departmental security groups in a lab
+environment. Compliance results reflect the
+defined lab access policy, not a formal
+enterprise compliance assessment.
