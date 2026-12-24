@@ -30,6 +30,7 @@ Microsoft Entra ID to establish a role-based
 access control (RBAC) baseline.
 
 | Security Group | Department |
+| --- | --- |
 | HR-Users | Human Resources |
 | Finance-Users | Finance |
 | IT-Users | Information Technology |
@@ -39,6 +40,18 @@ Each group was configured with assigned membership.
 These groups will serve as the baseline for
 identifying unauthorized and excessive access
 through automated PowerShell audits.
+### 1.3 Test User Provisioning
+
+Provisioned six fictional employee accounts across
+IT, Human Resources, Finance, and Sales.
+
+Configured department attributes and security
+group memberships to simulate an enterprise
+role-based access control environment.
+
+Introduced intentional access discrepancies to
+test the effectiveness of automated identity
+security auditing and least privilege validation.
 
 ## Project Status
 
