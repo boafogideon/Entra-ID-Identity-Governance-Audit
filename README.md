@@ -22,6 +22,8 @@ This project simulates an enterprise identity environment using Microsoft Entra 
 Established a Microsoft Entra ID Free tenant to
 simulate an enterprise identity environment for
 automated access auditing and security assessments.
+<img width="1916" height="802" alt="01-Entra-ID-Environment-Redacted" src="https://github.com/user-attachments/assets/5f19a731-11e1-441f-8ca1-23ed77da2e20" />
+
 ### 1.2 Security Group Configuration
 
 Created four department-based security groups in
@@ -34,6 +36,7 @@ access control (RBAC) baseline.
 | Finance-Users | Finance |
 | IT-Users | Information Technology |
 | Sales-Users | Sales |
+<img width="1917" height="862" alt="image" src="https://github.com/user-attachments/assets/49e2444a-2ae4-4afa-8748-2a78e34d3566" />
 
 Each group was configured with assigned membership.
 These groups will serve as the baseline for
@@ -43,6 +46,7 @@ through automated PowerShell audits.
 
 Provisioned six fictional employee accounts across
 IT, Human Resources, Finance, and Sales.
+<img width="1917" height="797" alt="image" src="https://github.com/user-attachments/assets/96a026e3-d0b1-4b5e-8c5b-cf188e108143" />
 
 Configured department attributes and security
 group memberships to simulate an enterprise
@@ -58,6 +62,7 @@ security auditing and least privilege validation.
 Installed PowerShell 7 and the required Microsoft
 Graph PowerShell modules to support automated
 identity and access auditing.
+<img width="1462" height="747" alt="sc4" src="https://github.com/user-attachments/assets/8185bf2c-4b6d-4b8c-9f0f-09ba6ad712c0" />
 
 Verified the installation of the Authentication,
 Users, and Groups modules.
