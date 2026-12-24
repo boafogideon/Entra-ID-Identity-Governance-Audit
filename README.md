@@ -93,6 +93,16 @@ security groups using Microsoft Graph PowerShell.
 Established a security group inventory for
 automated access validation.
 <img width="1470" height="676" alt="image" src="https://github.com/user-attachments/assets/64d41771-abf3-40f6-b91e-de1c4150d072" />
+### 2.5 Group Membership Inventory
+
+Retrieved employee security group memberships
+using PowerShell loops and Microsoft Graph.
+
+Compared departmental information against
+assigned security groups to identify excessive,
+incorrect, and missing access permissions.
+<img width="1467" height="701" alt="image" src="https://github.com/user-attachments/assets/d9a0b919-e8ef-4874-a360-1a79dbae453b" />
+
 
 
 
