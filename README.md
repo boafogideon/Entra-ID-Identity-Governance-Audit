@@ -76,6 +76,15 @@ retrieve user information and security group
 memberships while following least privilege principles.
 <img width="1460" height="746" alt="image" src="https://github.com/user-attachments/assets/37460e6c-42f0-4291-950f-8223a1c95b0c" />
 
+### 2.3 User Inventory
+
+Retrieved six employee accounts from Microsoft
+Entra ID using Microsoft Graph PowerShell.
+
+Collected display names, department attributes,
+and account statuses to establish an identity
+inventory for automated access auditing.
+<img width="1470" height="731" alt="sc6" src="https://github.com/user-attachments/assets/9a6aa9c3-3aef-47bd-a160-a25279cbda90" />
 
 
 ## Project Status
