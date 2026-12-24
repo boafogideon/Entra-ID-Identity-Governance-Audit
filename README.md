@@ -14,7 +14,6 @@ This project simulates an enterprise identity environment using Microsoft Entra 
 - Microsoft Entra ID
 - PowerShell
 - Microsoft Graph
-- GitHub
 
 ## Phase 1: Identity Lab Configuration
 
