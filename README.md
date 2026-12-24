@@ -51,6 +51,16 @@ role-based access control environment.
 Introduced intentional access discrepancies to
 test the effectiveness of automated identity
 security auditing and least privilege validation.
+## Phase 2: PowerShell and Microsoft Graph Integration
+
+### 2.1 PowerShell Environment Setup
+
+Installed PowerShell 7 and the required Microsoft
+Graph PowerShell modules to support automated
+identity and access auditing.
+
+Verified the installation of the Authentication,
+Users, and Groups modules.
 
 ## Project Status
 
