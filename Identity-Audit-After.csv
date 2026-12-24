@@ -1,0 +1,7 @@
+Employee,Department,Enabled,ExpectedGroup,ActualGroups,Status
+David Brown,Sales,TRUE,Sales-Users,Sales-Users,Compliant
+Devon Long,IT,FALSE,,,Compliant
+Gianna Davis,Sales,TRUE,Sales-Users,Sales-Users,Compliant
+Jessica Miller,HR,TRUE,HR-Users,HR-Users,Compliant
+Mike Williams,Finance,TRUE,Finance-Users,Finance-Users,Compliant
+Sarah Small,HR,TRUE,HR-Users,HR-Users,Compliant
