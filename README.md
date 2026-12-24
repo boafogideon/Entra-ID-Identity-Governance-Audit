@@ -148,6 +148,19 @@ employees with access discrepancies to support
 risk assessment, remediation, and access reviews.
 <img width="1911" height="987" alt="sc11" src="https://github.com/user-attachments/assets/b454b440-e013-482f-a108-83e50d43465b" />
 
+## Phase 5: Access Remediation and Validation
+
+### 5.1 Disabled Account Detection
+
+Simulated incomplete employee offboarding by
+disabling an employee account while retaining
+its existing security group membership.
+
+Reran the automated audit script and successfully
+identified the retained group membership.
+<img width="1457" height="625" alt="image" src="https://github.com/user-attachments/assets/deb85059-7e78-4471-aeee-328123796141" />
+
+
 
 
 
