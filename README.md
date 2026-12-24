@@ -86,6 +86,15 @@ and account statuses to establish an identity
 inventory for automated access auditing.
 <img width="1470" height="731" alt="sc6" src="https://github.com/user-attachments/assets/9a6aa9c3-3aef-47bd-a160-a25279cbda90" />
 
+### 2.4 Security Group Inventory
+
+Retrieved and verified four department-based
+security groups using Microsoft Graph PowerShell.
+Established a security group inventory for
+automated access validation.
+<img width="1471" height="677" alt="sc7" src="https://github.com/user-attachments/assets/88b4f81a-867a-4d85-83c3-3ec6d38cd2eb" />
+
+
 
 ## Project Status
 
