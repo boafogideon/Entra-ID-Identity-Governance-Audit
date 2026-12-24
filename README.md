@@ -127,6 +127,30 @@ against departmental security group requirements.
 | Compliance rate | 66.7% |
 <img width="1457" height="677" alt="sc9" src="https://github.com/user-attachments/assets/1087d660-a7c7-4ea5-bcf1-eb03dcc35bd6" />
 
+## Phase 4: Automated Audit Reporting
+
+Generated CSV reports using PowerShell to
+document identity audit results and access
+control discrepancies.
+
+### 4.1 Identity Audit Report
+
+Generated a comprehensive report containing
+employee information, account status, expected
+access, actual group memberships, and compliance
+status.
+<img width="1901" height="1007" alt="sc10" src="https://github.com/user-attachments/assets/ed85a3b3-9a80-4fd6-a836-79b8a6b8782b" />
+
+### 4.2 Access Findings Report
+
+Generated a filtered report containing only
+employees with access discrepancies to support
+risk assessment, remediation, and access reviews.
+<img width="1911" height="987" alt="sc11" src="https://github.com/user-attachments/assets/b454b440-e013-482f-a108-83e50d43465b" />
+
+
+
+
 
 
 
