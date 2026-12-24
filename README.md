@@ -92,7 +92,8 @@ Retrieved and verified four department-based
 security groups using Microsoft Graph PowerShell.
 Established a security group inventory for
 automated access validation.
-<img width="1471" height="677" alt="sc7" src="https://github.com/user-attachments/assets/88b4f81a-867a-4d85-83c3-3ec6d38cd2eb" />
+<img width="1470" height="676" alt="image" src="https://github.com/user-attachments/assets/64d41771-abf3-40f6-b91e-de1c4150d072" />
+
 
 
 
