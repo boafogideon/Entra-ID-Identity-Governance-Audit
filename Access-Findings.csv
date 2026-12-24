@@ -1,0 +1,3 @@
+Employee,Department,Enabled,ExpectedGroup,ActualGroups,Status
+David Brown,Sales,TRUE,Sales-Users,"Sales-Users, Finance-Users",Excess access
+Jessica Miller,HR,TRUE,HR-Users,IT-Users,Missing required access; Excess access
