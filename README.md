@@ -103,6 +103,31 @@ assigned security groups to identify excessive,
 incorrect, and missing access permissions.
 <img width="1467" height="701" alt="image" src="https://github.com/user-attachments/assets/d9a0b919-e8ef-4874-a360-1a79dbae453b" />
 
+## Phase 3: Automated Identity Access Auditing
+
+Developed a reusable PowerShell script using
+Microsoft Graph to evaluate employee access
+against departmental security group requirements.
+
+### Audit Capabilities
+
+- Excessive access detection
+- Missing access detection
+- Disabled account membership detection
+- Department-based access validation
+
+### Audit Results
+
+| Metric | Result |
+|---|---|
+| Employees audited | 6 |
+| Compliant employees | 4 |
+| Noncompliant employees | 2 |
+| Access discrepancies | 3 |
+| Compliance rate | 66.7% |
+<img width="1457" height="677" alt="sc9" src="https://github.com/user-attachments/assets/1087d660-a7c7-4ea5-bcf1-eb03dcc35bd6" />
+
+
 
 
 
