@@ -61,6 +61,17 @@ identity and access auditing.
 
 Verified the installation of the Authentication,
 Users, and Groups modules.
+### 2.2 Microsoft Graph Authentication
+
+Established a connection between PowerShell and
+Microsoft Entra ID using Microsoft Graph.
+
+Configured read-only delegated permissions to
+retrieve user information and security group
+memberships while following least privilege principles.
+<img width="1460" height="746" alt="image" src="https://github.com/user-attachments/assets/37460e6c-42f0-4291-950f-8223a1c95b0c" />
+
+
 
 ## Project Status
 
